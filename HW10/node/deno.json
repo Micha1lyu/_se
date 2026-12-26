@@ -1,0 +1,9 @@
+{
+  "name": "@micha1lyu/studyflow",
+  "version": "1.0.0",
+  "exports": "./deno.ts",
+  "lock": false,
+  "publish": {
+    "include": ["deno.json", "deno.ts", "README.md", "LICENSE", "public/**"]
+  }
+}

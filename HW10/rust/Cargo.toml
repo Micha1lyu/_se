@@ -1,0 +1,12 @@
+[package]
+name = "studyflow-task-priority"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Parse and sort Studyflow task priorities."
+documentation = "https://docs.rs/studyflow-task-priority"
+license = "MIT"
+readme = "README.md"
+keywords = ["studyflow", "tasks", "priority", "sorting"]
+categories = ["data-structures"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]

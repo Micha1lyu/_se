@@ -1,0 +1,17 @@
+{
+  "name": "hw10-studyflow",
+  "version": "1.0.0",
+  "description": "A local-first study task planner and task utilities from Studyflow for Cloudflare Workers.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["studyflow", "study-planner", "tasks", "cloudflare-workers"],
+  "engines": { "node": ">=22" },
+  "exports": { ".": "./public/model.js", "./server": "./server.mjs" },
+  "bin": { "studyflow": "bin/studyflow.mjs" },
+  "files": ["bin/", "public/", "server.mjs", "wrangler.jsonc"],
+  "scripts": {
+    "start": "node bin/studyflow.mjs",
+    "test": "node --test"
+  },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+}
